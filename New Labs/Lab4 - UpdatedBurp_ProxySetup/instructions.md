@@ -79,7 +79,7 @@ That is the quickest method and does not depend on the image. Step 7 shows how t
 
 <br>
 
-<img width="448" height="809" alt="image" src="https://github.com/user-attachments/assets/efd1dec9-b671-4b15-b82b-6c300a4737b5" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/efd1dec9-b671-4b15-b82b-6c300a4737b5" />
 
 <br>
 
