@@ -1,4 +1,4 @@
-This is a lab from **John Strand's [Fundamentals of Android Application Security Testing](https://learning.antisyphontraining.com/courses/fundamentals-of-android-application-security-testing)** Course.
+This is a lab from **John Strand's [Fundamentals of Android Application Security Testing Course](https://learning.antisyphontraining.com/courses/fundamentals-of-android-application-security-testing)** 
 
 <hr>
 
