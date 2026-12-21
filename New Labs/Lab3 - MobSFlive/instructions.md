@@ -40,6 +40,8 @@ Behold! Your very own emulated Virtual Android!
 
 ![](/New%20Labs/attachments/devicewindow.png)
 
+<hr>
+
 ## Step 1: Get the Target APK ##
 
 We will use the **OWASP MASTG Hacking Playground** app as the worked example. It is intentionally vulnerable and open-source, so it is safe to upload.
@@ -64,6 +66,7 @@ sha256sum MSTG-Android-Java.apk
 
 <img width="866" height="316" alt="image" src="https://github.com/user-attachments/assets/ae92010b-47f4-49ff-a3f5-1607c200278f" />
 
+<hr>
 
 ## Step 2: Upload and Scan ##
 
@@ -93,6 +96,8 @@ For the MASTG app you should see:
 | Min / Target SDK | 21 / 28 |
 
 The `Security Score` is MobSF's own rough rating. Do not put it in a report as a finding; use it only as a quick first impression.
+
+<hr>
 
 ## Step 3: Exported Components ##
 
