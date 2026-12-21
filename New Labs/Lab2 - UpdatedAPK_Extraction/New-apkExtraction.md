@@ -89,6 +89,8 @@ adb pull [PATH_TO_APP] analyze-me.apk
 
 <img width="1054" height="126" alt="image" src="https://github.com/user-attachments/assets/beae059a-9267-4783-8b48-73ef0ef334b3" />
 
+<hr>
+
 ## Running MobSF
 
 First, check if Docker is installed:
