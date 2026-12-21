@@ -2,8 +2,6 @@ This is a lab from **John Strand's [Fundamentals of Android Application Security
 
 <hr>
 
-If your device isn't booted yet, launch it with the following, look at [Lab Setup](/New%20Labs/NewLab_Setup.md/#Launching%the%Device)
-
 First, let's launch the Android emulator. If your emulator is already running, you can skip this step.
 
 Start by opening a terminal:
