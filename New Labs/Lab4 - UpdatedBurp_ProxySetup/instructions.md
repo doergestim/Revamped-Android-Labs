@@ -1,5 +1,3 @@
-# Install, Set Up, and Use Burp Proxy
-
 Burp Suite sits between the app and the internet so you can watch, pause, and change the traffic an app sends. In this lab you install Burp on the VM, point the Pixel_9 emulator's traffic through it, and install Burp's certificate on the device so you can start working with HTTPS as well as HTTP.
 
 By the end you will see the emulator's web traffic appear in Burp's HTTP history. Full HTTPS interception for every app needs Burp's CA in the **system** trust store, which is the next lab; this lab gets the proxy working, captures HTTP, installs the CA to the **user** store, and explains the gap.
@@ -12,6 +10,8 @@ cd ~/Android/Sdk/emulator/
 ```
 
 <img width="1237" height="910" alt="image" src="https://github.com/user-attachments/assets/723bcbd4-d376-461a-a768-10fc75da8c03" />
+
+<hr>
 
 ## Step 1: Install and Start Burp
 
@@ -38,6 +38,8 @@ The first time Burp starts:
    
 <img width="851" height="578" alt="image" src="https://github.com/user-attachments/assets/14f365d7-11c4-4a3b-94ef-d30b6c7404f2" />
 
+<hr>
+
 ## Step 2: Check Burp's Proxy Listener
 
 Burp listens on `127.0.0.1:8080` by default, and that is all we need. Confirm it:
@@ -50,6 +52,7 @@ Go to **Proxy -> Proxy settings**. A **Settings** window opens at **Tools -> Pro
 
 Leave it on the default. You do not need to bind it to a special interface. 
 
+<hr>
 
 ## Step 3: Point the Emulator at Burp
 
@@ -179,7 +182,7 @@ You should be able to see the cert:
 
 <img width="232" height="153" alt="image" src="https://github.com/user-attachments/assets/d736e20b-7489-43da-a94b-806e87e9bb94" />
 
-
+<hr>
 
 ## Step 6: What the User Store Does and Does Not Get You
 
@@ -200,6 +203,7 @@ You will likely already see one for the emulator's own background connection to 
 
 To make apps that ignore the user store trust Burp, the CA has to go in the **system** trust store, which needs root and is covered in the next lab. This lab leaves you with a working proxy, captured HTTP, and the CA staged in the user store.
 
+<hr>
 
 ## Summary
 
@@ -210,12 +214,3 @@ To make apps that ignore the user store trust Burp, the CA has to go in the **sy
 | HTTP history | Plain HTTP appears with no trust needed; the proof the proxy works |
 | User-store CA | Needed but not sufficient; apps targeting Android 7.0+ ignore it unless they opt in |
 | System-store CA (next lab) | What lets you decrypt HTTPS from apps that ignore the user store |
-
-***
-
-<b><i>Continuing the course? </br>[Next Lab](/Labs/LAB_05_Import_Burp_Certificate_To_System_Trust_Store/burp-proxy-system-cert-trust.md)</i></b>
-
-<b><i>Want to go back? </br>[Previous Lab](/Labs/LAB_03_MobSF_Live/instructions.md)</i></b>
-
-<b><i>Looking for a different lab? </br>[Lab Directory](/navigation.md)</i></b>
-
