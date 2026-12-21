@@ -1,7 +1,5 @@
-# Extracting an APK for static analysis
+This is a lab from **John Strand's [Fundamentals of Android Application Security Testing Course](https://learning.antisyphontraining.com/courses/fundamentals-of-android-application-security-testing)** 
 
-
-#### This lab is the UPDATED VERSION
 <hr>
 
 If your device isn't booted yet, launch it with the following, look at [Lab Setup](/New%20Labs/NewLab_Setup.md/#Launching%the%Device)
