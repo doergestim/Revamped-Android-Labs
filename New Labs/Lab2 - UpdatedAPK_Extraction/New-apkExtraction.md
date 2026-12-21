@@ -144,6 +144,8 @@ The report includes information about the application's permissions, exported co
 
 We will explore these findings in more detail in the next lab, using a deliberately vulnerable Android application.
 
+<hr>
+
 ## Analyzing Other Apps
 
 You can also extract APKs from applications installed directly through the Android interface.
@@ -209,6 +211,8 @@ adb pull [PATH_TO_APP] OpenCamera-extracted.apk
 
 
 You can now upload the extracted APK to MobSF for static analysis.
+
+<hr>
 
 ## Using ADB with Physical Android Devices
 
