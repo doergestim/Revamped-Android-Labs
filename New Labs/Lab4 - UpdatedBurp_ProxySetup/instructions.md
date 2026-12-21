@@ -105,7 +105,7 @@ That is the quickest method and does not depend on the image. Step 7 shows how t
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/17d91294-5ee3-4a83-a014-05ca28f91657" />
 
-
+<hr>
 
 ## Step 4: Capture Plain HTTP
 
@@ -128,6 +128,8 @@ Back in Burp, go to **Proxy -> HTTP history**. You should see `GET /` to `http:/
 ![](images/burp_http_history.png)
 
 If you see it, the proxy is working. If not, jump to Troubleshooting.
+
+<hr>
 
 ## Step 5: Install Burp's CA Certificate (User Store)
 
