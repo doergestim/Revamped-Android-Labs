@@ -245,12 +245,3 @@ Once connected, you can use the same `pm list packages`, `pm path`, and `adb pul
 
 >[!NOTE]
 >Some applications use split APKs, meaning that extracting only `base.apk` might not provide the complete application. Extracting an APK does not include the application's private user data.
-
-
-***                                                                 
-
-<b><i>Continuing the course? </br>[Next Lab](/New%20Labs/Lab3%20-%20MobSFlive/instructions.md)</i></b>
-
-<b><i>Want to go back? </br>[Previous Lab](/New%20Labs/Lab1%20-%20UpdatedADB_Cheatsheet/New-adbCheatsheet.md)</i></b>
-
-<b><i>Looking for a different lab? </br>[Lab Directory](/navigation.md)</i></b>
