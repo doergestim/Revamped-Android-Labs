@@ -57,7 +57,7 @@ adb install -r F-Droid.apk
 
 In the android emulator, swipe up using your mouse to open the app menu. F-Droid should already be installed : 
 
-<img width="533" height="867" alt="image" src="https://github.com/user-attachments/assets/db59c2b3-cad7-4026-a2b3-520c4bc0d070" />
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/db59c2b3-cad7-4026-a2b3-520c4bc0d070" />
 
 <br>
 
