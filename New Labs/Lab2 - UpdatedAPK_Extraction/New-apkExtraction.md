@@ -2,6 +2,8 @@ This is a lab from **John Strand's [Fundamentals of Android Application Security
 
 <hr>
 
+## Launching the Device
+
 First, let's launch the Android emulator. If your emulator is already running, you can skip this step.
 
 Start by opening a terminal:
