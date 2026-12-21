@@ -75,7 +75,7 @@ That is the quickest method and does not depend on the image. Step 7 shows how t
 >[!NOTE]
 >GUI alternative: on the device, **Settings -> Network & internet -> Internet**, tap the gear next to **AndroidWifi**, tap the **pencil** (Modify) icon at the top right, open **Advanced options**, set **Proxy** to **Manual**, host `10.0.2.2`, port `8080`, **Save**. This is a per-Wi-Fi setting, separate from the adb global proxy above: while the adb proxy is set, this screen still shows Proxy **None**. Use one method, not both.
 
-<img width="220" height="400" alt="image" src="https://github.com/user-attachments/assets/3d0c798d-b19b-4803-849b-4952e741e41c" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/3d0c798d-b19b-4803-849b-4952e741e41c" />
 
 <br>
 
