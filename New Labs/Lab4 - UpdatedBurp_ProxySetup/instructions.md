@@ -83,27 +83,27 @@ That is the quickest method and does not depend on the image. Step 7 shows how t
 
 <br>
 
-<img width="462" height="810" alt="image" src="https://github.com/user-attachments/assets/43715af0-bf56-4d30-875f-e9156d203a2d" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/43715af0-bf56-4d30-875f-e9156d203a2d" />
 
 <br>
 
-<img width="455" height="811" alt="image" src="https://github.com/user-attachments/assets/db969fc3-2f84-4b45-a231-64cb04724c9c" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/db969fc3-2f84-4b45-a231-64cb04724c9c" />
 
 <br>
 
-<img width="441" height="805" alt="image" src="https://github.com/user-attachments/assets/1f817adf-d8c3-4b2d-9028-009122fd51ec" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/1f817adf-d8c3-4b2d-9028-009122fd51ec" />
 
 <br>
 
-<img width="446" height="804" alt="image" src="https://github.com/user-attachments/assets/28eb153d-693a-4998-b495-0d212d342da9" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/28eb153d-693a-4998-b495-0d212d342da9" />
 
 <br>
 
-<img width="455" height="809" alt="image" src="https://github.com/user-attachments/assets/37452ef2-0596-4383-811a-d88ff7a4c0af" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/37452ef2-0596-4383-811a-d88ff7a4c0af" />
 
 <br> 
 
-<img width="460" height="810" alt="image" src="https://github.com/user-attachments/assets/17d91294-5ee3-4a83-a014-05ca28f91657" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/17d91294-5ee3-4a83-a014-05ca28f91657" />
 
 
 
