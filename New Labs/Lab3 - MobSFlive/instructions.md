@@ -10,11 +10,12 @@ The core of this lab needs only a web browser. Two optional parts (Step 1 Option
 
 Your goal is to analyze the results and note down anything that stands out for later labs (Burp, Frida, dynamic testing). Fill in the findings table at the end of the lab as you go.
 
-
 >[!NOTE]
 >MobSF.live is a shared server. If an upload hangs or the site is busy, wait a few minutes and try again. MobSF.live only does **static** analysis; ignore the `Start Dynamic Analysis` option.
 
-# Launching the Device
+<hr>
+
+## Launching the Device
 
 If the emulated android device is already launched, **you can skip this part**!
 
