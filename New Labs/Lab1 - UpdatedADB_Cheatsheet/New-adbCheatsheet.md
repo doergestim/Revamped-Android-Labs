@@ -6,7 +6,7 @@
 
 If your device isn't booted yet, launch it with the following, look at [Lab Setup](/New%20Labs/NewLab_Setup.md/#Launching%the%Device)
 
-# Launching the Device
+## Launching the Device
 
 Start by opening a terminal:
 
