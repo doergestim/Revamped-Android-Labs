@@ -57,11 +57,11 @@ adb install -r F-Droid.apk
 
 In the android emulator, swipe up using your mouse to open the app menu. F-Droid should already be installed : 
 
-<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/db59c2b3-cad7-4026-a2b3-520c4bc0d070" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/db59c2b3-cad7-4026-a2b3-520c4bc0d070" />
 
 <br>
 
-<img width="461" height="819" alt="image" src="https://github.com/user-attachments/assets/cc742338-51a2-4113-8630-02778ebc7f36" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/cc742338-51a2-4113-8630-02778ebc7f36" />
 
 To find the package name, use Android's package manager utility, `pm`, to list installed packages and pipe the output to `grep` to find F-Droid.
 
@@ -152,23 +152,23 @@ You can also extract APKs from applications installed directly through the Andro
 
 Open **F-Droid** on your Android emulator and search for **Open Camera**.
 
-<img width="464" height="829" alt="image" src="https://github.com/user-attachments/assets/ccde5723-68df-4593-9c46-e41d810edfe8" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/ccde5723-68df-4593-9c46-e41d810edfe8" />
 
 <br>
 
-<img width="466" height="826" alt="image" src="https://github.com/user-attachments/assets/b40db286-b434-430d-9bdc-fa5d60002499" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/b40db286-b434-430d-9bdc-fa5d60002499" />
 
 <br>
 
-<img width="482" height="829" alt="image" src="https://github.com/user-attachments/assets/2c2e3ab4-c112-4d7c-8777-70c55bdbb873" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/2c2e3ab4-c112-4d7c-8777-70c55bdbb873" />
 
 <br>
 
-<img width="469" height="825" alt="image" src="https://github.com/user-attachments/assets/fb1209d5-3cf2-47fe-8fe6-5b4dec0d624c" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/fb1209d5-3cf2-47fe-8fe6-5b4dec0d624c" />
 
 <br>
 
-<img width="476" height="826" alt="image" src="https://github.com/user-attachments/assets/d880d041-2abc-4d4a-8bca-d497f4263aae" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/d880d041-2abc-4d4a-8bca-d497f4263aae" />
 
 <br>
 
