@@ -154,36 +154,24 @@ Open **F-Droid** on your Android emulator and search for **Open Camera**.
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/ccde5723-68df-4593-9c46-e41d810edfe8" />
 
-<br>
-
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/b40db286-b434-430d-9bdc-fa5d60002499" />
-
-<br>
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/2c2e3ab4-c112-4d7c-8777-70c55bdbb873" />
 
-<br>
-
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/fb1209d5-3cf2-47fe-8fe6-5b4dec0d624c" />
-
-<br>
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/d880d041-2abc-4d4a-8bca-d497f4263aae" />
 
 <br>
 
 When prompted, open Settings and enable Allow from this source to let F-Droid install the application.
-<img width="502" height="839" alt="image" src="https://github.com/user-attachments/assets/48d22de7-e457-4a08-b05b-2d44b5cc7daf" />
 
-<br>
+<img width="502" height="839" alt="image" src="https://github.com/user-attachments/assets/48d22de7-e457-4a08-b05b-2d44b5cc7daf" />
 
 <img width="355" height="554" alt="image" src="https://github.com/user-attachments/assets/8a0a1a44-e49b-4561-9724-df1f833c8a8b" />
 
-<br>
-
 <img width="476" height="818" alt="image" src="https://github.com/user-attachments/assets/1e69e056-201b-4a66-92cc-df8fb20aea46" />
 
-<br>
 
 Once installed, return to your Ubuntu terminal and find the application's package name:
 
