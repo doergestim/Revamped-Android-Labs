@@ -1,4 +1,8 @@
-# Static Analysis with MobSF.live #
+This is a lab from **John Strand's [Fundamentals of Android Application Security Testing Course](https://learning.antisyphontraining.com/courses/fundamentals-of-android-application-security-testing)** 
+
+<hr>
+
+## Lab Objective
 
 In this lab we will use [MobSF.live](https://mobsf.live), the public hosted instance of the Mobile Security Framework (MobSF) static analyzer published by the MobSF project. It is the same engine you would run locally, but there is nothing to install: you upload an APK from your browser and get the full static report.
 
