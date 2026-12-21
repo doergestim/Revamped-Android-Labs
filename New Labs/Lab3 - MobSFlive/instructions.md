@@ -149,6 +149,8 @@ The MASTG app requests one dangerous permission: `WRITE_EXTERNAL_STORAGE`. Keep 
 
 Permissions are not the most useful section for an app tester, but they are important for malware analysis. The related `Malware Analysis -> Abused Permissions` section lists permissions commonly abused by malware.
 
+<hr>
+
 ## Step 6: Android API ##
 
 Open the menu and select `Android API`.
@@ -164,6 +166,8 @@ The table shows 10 rows per page, so use `Next` (or the `Search` box) to reach t
  * **Crypto**, **Base64 Encode**, **Base64 Decode**: where the app handles encryption or encoded data.
 
 Click through at least one WebView file and find where the JavaScript interface is added.
+
+<hr>
 
 ## Step 7: Code Analysis ##
 
@@ -188,6 +192,8 @@ This is MobSF's rule-based code scan of the decompiled Java. For the MASTG app y
 Every one of these needs manual validation. Open the flagged file and ask: does user-controlled input actually reach this code? A raw SQL query that only uses constants is not SQL injection.
 
 Note the `secure` finding for SSL pinning. You will need to bypass that in the dynamic labs before Burp can see the app's traffic.
+
+<hr>
 
 ## Step 8: Reconnaissance ##
 
@@ -216,6 +222,8 @@ For each candidate, search for it in the decompiled source and work out what it 
 
 The raw strings from resources, native libraries, and code. Use your browser's search (Ctrl+F) here for words like `password`, `key`, `token`, `http`, and `admin`.
 
+<hr>
+
 ## Step 9: Browsable Activities ##
 
 Open the menu and select `Browsable Activities`.
@@ -229,6 +237,8 @@ adb shell am start -a android.intent.action.VIEW -d "scheme://host/path"
 ```
 
 The MASTG app has **no** browsable activities, so this section is empty. That is expected.
+
+<hr>
 
 ## Step 10: Certificate ##
 
@@ -249,9 +259,13 @@ Janus (CVE-2017-13156) lets an attacker inject code into an APK without breaking
 
 This is why MobSF rates Janus as `warning` for the MASTG app but `high` for InsecureBankv2 in the challenge below. When you report it, state the affected Android versions and, if relevant, their current market share.
 
-## Step 11: Save Your Report ##
+<hr>
+
+## Save Your Report ##
 
 Use `PDF Report` or `Print Report` in the menu to keep a copy of the report with your notes.
+
+<hr>
 
 ## Challenge: The Empty Report ##
 
@@ -298,6 +312,8 @@ If the post-login screen (`Transfer`, `View Statement`, `Change Password`) opens
 
 ![InsecureBankv2 PostLogin screen opened on the emulator without logging in](images/emulator_postlogin.png)
 
+<hr>
+
 ## Summary ##
 
 | MobSF Section | Attacker Perspective | Defender Perspective |
@@ -320,11 +336,4 @@ Copy this table into your notes and fill it in for each app you scan (MASTG, Ins
 | 2 | | | | |
 | 3 | | | | |
 
-***
-
-<b><i>Continuing the course? </br>[Next Lab](/New%20Labs/Lab4%20-%20UpdatedBurp_ProxySetup/instructions.md)</i></b>
-
-<b><i>Want to go back? </br>[Previous Lab](/New%20Labs/Lab2%20-%20UpdatedAPK_Extraction/New-apkExtraction.md)</i></b>
-
-<b><i>Looking for a different lab? </br>[Lab Directory](/navigation.md)</i></b>
 
