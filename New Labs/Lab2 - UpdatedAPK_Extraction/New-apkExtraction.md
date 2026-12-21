@@ -27,6 +27,8 @@ Behold! Your very own emulated Virtual Android!
 
 ![](/New%20Labs/attachments/devicewindow.png)
 
+<hr>
+
 ## Downloading the APK
 
 We need to start by getting the package name for the application. Let's open a new terminal: <br>
