@@ -78,7 +78,8 @@ adb -s 127.0.0.1:5555 shell pm list packages | grep key
 When penetration testing mobile apps, it is possible that you will receive the APK files outside of the Google Play store, as a stand-alone APK file. In which case, you will likely use adb to install the app. This is easily accomplished with adb's install command. After installing the app, you can use adb shell to find the package name after the APK is installed.
 
 ***
-# Installing third-party apps
+
+## Installing third-party apps
 
 
 Let's play with a third-party app called F-Droid.  Often times you will be given a .apk file to test.  This will walk through how to install those apps outside of the Google Play Store.
