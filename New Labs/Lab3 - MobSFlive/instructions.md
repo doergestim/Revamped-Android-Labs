@@ -120,6 +120,8 @@ To see how each component is declared, use the menu to go to `Security Analysis 
 
 ![DECOMPILED CODE card with View AndroidManifest.xml and the download buttons highlighted](images/mobsflive_decompiled.png)
 
+<hr>
+
 ## Step 4: Manifest Analysis ##
 
 Open the menu and select `Security Analysis -> Manifest Analysis`.
@@ -132,6 +134,8 @@ For the MASTG app you should see two findings:
  * **Application Data can be Backed up** (`android:allowBackup=true`). App data can be extracted with a backup, which is worth testing later if the app stores anything sensitive locally.
 
 These are configuration findings. Their real severity depends on what the app stores and who it targets, so note them and confirm impact before reporting.
+
+<hr>
 
 ## Step 5: Permissions ##
 
