@@ -274,7 +274,7 @@ On Android, open **Settings → Security & privacy → More security & privacy �
 
 **Encryption & credentials** is near the bottom of the More security & privacy page. You can also search Android Settings for **trusted credentials**.
 
-![PortSwigger CA listed in Android's system trust store](images/system_cert.png)
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/7bdf3b22-b823-452a-a518-fa652e42749e" />
 
 Confirm that the certificate is on the **System** tab before proceeding.
 
