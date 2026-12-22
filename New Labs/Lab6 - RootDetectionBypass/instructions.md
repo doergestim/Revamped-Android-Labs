@@ -1,10 +1,10 @@
-# Root Detection Bypass with Frida
-
 Many apps refuse to run on a rooted phone or an emulator. They call it a security feature: on a compromised device an attacker can read the app's memory, hook its functions, and dump its secrets, so the app checks for signs of root and exits if it finds any.
 
 As a tester, that check is the first thing standing between you and the app. In this lab you will make an app that quits on our emulator run anyway, by hooking its root check at runtime with **Frida**. Nothing about the app on disk changes; we only change what its code returns while it runs.
 
 Target: **OWASP UnCrackable-Level1**, a small open-source crackme built for exactly this.
+
+<hr>
 
 ## How Root Detection Works
 
@@ -16,6 +16,8 @@ There is no single "am I rooted?" call in Android, so apps stack up cheap heuris
  * Writable system partitions, `ro.debuggable=1`, known root-cloaking hooks, and so on.
 
 Each check is usually a method returning a boolean, and the app trips if any return `true`. That is the weakness we exploit: force those methods to return `false` and the app believes it is on a clean device.
+
+<hr>
 
 ## Step 1: Install Frida
 
@@ -37,6 +39,8 @@ frida --version
 
 >[!NOTE]
 >`frida --version` prints the Frida **core** version (for example `17.19.0`). That is the number that must match `frida-server`. The `frida-tools` package has its own, different version number; ignore it here.
+
+<hr>
 
 ## Step 2: Start the Emulator and Confirm Root
 
@@ -67,6 +71,8 @@ adb shell getprop ro.product.cpu.abi
 ```
 
 On a typical Intel or AMD laptop this is `x86_64`. On an Apple-silicon Mac it is `arm64-v8a`.
+
+<hr>
 
 ## Step 3: Install frida-server on the Emulator 
 
@@ -106,6 +112,7 @@ A list of running processes means the two halves are talking.
 
 <img width="610" height="197" alt="Screenshot From 2026-10-01 11-25-17" src="https://github.com/user-attachments/assets/ebad245e-25d8-48d5-8828-1a0d73ed2dcb" />
 
+<hr>
 
 ## Step 4: Install the Target and Watch It Quit ##
 
@@ -126,6 +133,8 @@ The app immediately shows **"Root detected! This is unacceptable. The app is now
 
 ![](images/rootdetected.png)
 
+<hr>
+
 ## Step 5: Find the Check ##
 
 You already scanned APKs with MobSF, so you know how to get the decompiled code. For this app the root logic is in class **`sg.vantagepoint.a.c`**, three static methods that each return a boolean:
@@ -137,6 +146,8 @@ You already scanned APKs with MobSF, so you know how to get the decompiled code.
 | `c()` | known superuser files exist |
 
 `MainActivity.onCreate()` runs `if (c.a() || c.b() || c.c())` and, if any is true, shows the dialog and exits. Because it is an OR, forcing **all three** to return `false` is the reliable fix.
+
+<hr>
 
 ## Step 6: Write the Bypass ##
 
@@ -159,6 +170,8 @@ EOF
 
 `Java.use` grabs the class; replacing each method's `.implementation` swaps in our version, which logs and returns `false`.
 
+<hr>
+
 ## Step 7: Run It ##
 
 The check runs in `onCreate`, the instant the app starts, so we must hook it **before** the app runs, not after. `-f` tells Frida to **spawn** the app itself and inject the script first:
@@ -176,6 +189,8 @@ To leave the Frida prompt, type `exit`.
 >[!NOTE]
 >Difference that matters: `-f <package>` **spawns** a fresh process with the script already in place. `frida -U <package>` (or `-n`) **attaches** to a process that is already running, which is too late for a check that runs at startup. Startup checks always need spawn.
 
+<hr>
+
 ## Challenge ##
 
 1. **Read the secret.** UnCrackable-Level1 is really a crackme: type anything in the box and press VERIFY and it says "Nope...". The correct string is decrypted at runtime by `sg.vantagepoint.uncrackable1.a.a()`. Hook that method (or the AES call it uses) with Frida and print the value it compares against. What is the secret string?
@@ -183,6 +198,8 @@ To leave the Frida prompt, type `exit`.
 2. **A cruder bypass.** Instead of the root methods, hook `java.lang.System.exit` to do nothing. Explain what the user sees with this approach versus the Step 6 approach, and why hooking the check itself is cleaner.
 
 3. **Think like the defender.** Root detection that lives in easily hooked Java methods is weak. Name two things a developer could do to make this bypass harder, and say whether either actually stops an attacker with Frida or only slows them down.
+
+<hr>
 
 ## Summary ##
 
@@ -194,10 +211,3 @@ To leave the Frida prompt, type `exit`.
 | The bypass | Replace the detection methods so they return `false`; the APK on disk is untouched |
 | Defender view | Java-level checks only slow a determined attacker; move sensitive logic server-side |
 
-***
-
-<b><i>Continuing the course? </br>[Next Lab](/navigation.md)</i></b>
-
-<b><i>Want to go back? </br>[Previous Lab](/navigation.md)</i></b>
-
-<b><i>Looking for a different lab? </br>[Lab Directory](/navigation.md)</i></b>
