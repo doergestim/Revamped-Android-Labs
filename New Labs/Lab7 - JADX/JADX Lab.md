@@ -1,3 +1,7 @@
+This is a lab from **John Strand's [Fundamentals of Android Application Security Testing Course](https://learning.antisyphontraining.com/courses/fundamentals-of-android-application-security-testing)** 
+
+<hr>
+
 ## Lab Objective:
 
 - Install JADX and download the training app on Ubuntu.
