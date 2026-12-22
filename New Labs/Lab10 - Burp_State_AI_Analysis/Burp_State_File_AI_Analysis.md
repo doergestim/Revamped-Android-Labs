@@ -712,13 +712,14 @@ cd ~/Android/Sdk/emulator/
 
 The Android VM may take a short while to start. During the startup process, two dialog boxes will appear. Press **OK** on both of them.
 
-![image](./attachments/img02.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/0deb1718-79d1-4dfa-acf9-be870f0b4557" />
 
-![image](./attachments/img03.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/6b5ca102-bb52-436c-a775-e69e6f8cfc2c" />
+
 
 After the Android VM launches, you will be able to interact with it through its graphical interface.
 
-![image](./attachments/img04.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/3575ff12-b3c7-4d3f-86a8-edb6649011ae" />
 
 <hr>
 
@@ -763,7 +764,8 @@ The terminal should display **Success**.
 
 Go back to the Android VM and find the **TeamNotes** application in the launcher.
 
-![image](./attachments/img08.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/1817b47e-8ea7-4264-b0de-9ff5c36bc3d4" />
+
 
 <hr>
 
@@ -801,7 +803,8 @@ Select the search icon in Ubuntu, type `Burp Suite`, and press `Enter` to launch
 
 ![image](./attachments/img12.png)
 
-![image](./attachments/img13.png)
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/20a007bc-1772-4bdf-a679-c12b6d19db5c" />
+
 
 In the next two windows select **Next** and **Start Burp**.
 
@@ -838,24 +841,27 @@ Open **TeamNotes** from the Android application launcher.
 
 The application opens on its sign-in screen.
 
-![image](./attachments/img18.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/f2862019-e304-4fe4-93bb-02b50f9a11e1" />
+
 
 For a useful unsuccessful response in the dataset, first try:
 
 - **Email:** `alice@example.com`
 - **Password:** `WrongPassword!`
 
-![image](./attachments/img19.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/f6d63f14-273a-4b4a-b850-9ddf509620c0" />
+
 
 The application should show **Invalid email or password (401)**.
 
-![image](./attachments/img20.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/f67feaaa-b5cd-49eb-88c6-6ed2c9e2aded" />
+
 
 Then sign in with the correct password, `Password123!`.
 
 After a successful sign-in, you will see **Welcome, Alice** and the dashboard.
 
-![image](./attachments/img21.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/6cf531c2-7a9c-430e-9e57-a3cfa0e4c7c2" />
 
 Open **Proxy -> HTTP history** in Burp and confirm that the above generated traffic appear.
 
@@ -875,15 +881,16 @@ At this stage, use the application's features. Save changes to object IDs in Rep
 
 Press **My Notes**. You will observe that Alice has already some notes.
 
-![image](./attachments/img23.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/05e108bd-7983-45ec-8080-eb1987748788" />
+
 
 Open **Conference checklist**, then **Meeting notes**. Use **Home** to return to the dashboard when necessary.
 
 Press **View Author** to see the author of the **Meeting notes** note. Return to My Notes afterward.
 
-![image](./attachments/img24.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/15496d5f-3d47-46ac-94d2-47a59d8820ad" />
 
-![image](./attachments/img25.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/294d1c1e-9cb2-4bbd-a79e-b9e0167fb122" />
 
 Open the **HTTP History** tab in Burp to view the generated traffic.
 
@@ -898,17 +905,19 @@ Press **+ New Note** and fill in:
 - **Title:** `Travel checklist`
 - **Content:** `Bring laptop and charger`
 
+
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/cb856b07-2a58-4888-89d3-4551a6e3ae99" />
+
 Press **Save Note**.
 
-![image](./attachments/img27.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/f33a6ae1-319a-4913-9610-0d412bb47d24" />
 
-![image](./attachments/img28.png)
-
-![image](./attachments/img29.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/96a38ce7-4c2e-467c-a8a0-987c09e6e1ae" />
 
 In the **Notes** tab we can see our new note.
 
-![image](./attachments/img30.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/2dacdf20-79ab-4588-b897-9387be4f93be" />
+
 
 <br>
 
@@ -920,13 +929,14 @@ Press **Edit Note** and change its content to:
 Bring laptop, charger and security badge
 ```
 
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/49936a58-a2b9-4a52-a63a-77d2e732a936" />
+
 Press **Save Note**.
 
-![image](./attachments/img31.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/95ef7f52-325b-4509-ae5f-b7f45a7f816e" />
 
-![image](./attachments/img32.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/e52f2b29-52af-496c-af8a-37c63e268393" />
 
-![image](./attachments/img33.png)
 
 <br>
 
@@ -934,11 +944,12 @@ Press **Save Note**.
 
 Open **Travel checklist**, press **Delete Note**, then confirm **Delete**.
 
-![image](./attachments/img34.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/954dc494-5b18-4fe7-9c79-fd402f7503b4" />
+
 
 ![image](./attachments/img35.png)
 
-![image](./attachments/img36.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/95b4c740-7342-42d9-98c5-a17ea707fdb1" />
 
 The application returns to the notes list. Keep the three original notes intact; we will use them during verification.
 
@@ -948,13 +959,14 @@ The application returns to the notes list. Keep the three original notes intact;
 
 Open **Search**. Enter `conference` and press **Search Notes**. Then repeat with `training` and `no-matching-note`.
 
-![image](./attachments/img37.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/10b75b68-1928-4a0f-b0d7-e06e0c4ae3e3" />
 
-![image](./attachments/img38.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/e33ef38a-8b12-407f-88dd-4d1527483f76" />
 
-![image](./attachments/img39.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/392cec96-e7f9-468f-8146-db7866739fde" />
 
-![image](./attachments/img40.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/841d2172-d4c3-4731-bed8-dd6e1389b6da" />
+
 
 Now enter an opening double quote followed by `conference`, with no closing quote:
 
@@ -964,9 +976,10 @@ Now enter an opening double quote followed by `conference`, with no closing quot
 
 Press **Search Notes** again. This produces an error response. The app displays a short message; Burp contains the complete API response.
 
-![image](./attachments/img41.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/7be8902d-f9d3-4843-8251-7dab6515889c" />
 
-![image](./attachments/img42.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/d70ed35a-97cf-4696-8ac8-66f16df5c4cb" />
+
 
 Do not assume that a database-related error proves SQL injection. We will examine what the response actually reveals later.
 
@@ -976,15 +989,17 @@ Do not assume that a database-related error proves SQL injection. We will examin
 
 Open **Your Team**, or press **Team** in the bottom navigation. The list contains Alice, Bob and Charlie.
 
-![image](./attachments/img43.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/67c89fed-d1c8-4774-90ea-7676131afbc7" />
 
-![image](./attachments/img44.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/ff5d6381-81a5-49d2-b67e-3923f1d3c744" />
+
 
 Open **Bob**, then return and open **Charlie**.
 
 The team-profile screen displays a person's name and department.
 
-![image](./attachments/img45.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/5ed97a4b-672c-46fa-9c7d-bf5a93ab917e" />
+
 
 <br>
 
@@ -992,9 +1007,10 @@ The team-profile screen displays a person's name and department.
 
 Press **Account** in the bottom navigation. This screen displays Alice's account details.
 
-![image](./attachments/img46.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/00f581b0-59eb-484f-bad8-e3d797f01616" />
 
-![image](./attachments/img47.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/49f28c54-c9fb-44cc-aac0-5e08f7078cdd" />
+
 
 <br>
 
@@ -1002,9 +1018,10 @@ Press **Account** in the bottom navigation. This screen displays Alice's account
 
 Return to **Home** and open **Workspace Insights**.
 
-![image](./attachments/img48.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/f9b5aa4a-9f31-4101-a808-019d9b4da08e" />
 
-![image](./attachments/img49.png)
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/bba6cf56-889e-435e-964e-70b1e3af789b" />
+
 
 The total notes count should be `5` after the temporary note has been deleted, provided no other changes were made. The traffic is worth investigating because the intended policy restricts workspace-wide administrative statistics to administrators.
 
@@ -1217,7 +1234,7 @@ Finish with five prioritized manual verification steps and a short list
 of unresolved questions. The tester will verify your conclusions in Burp.
 ```
 
-![image](./attachments/img67.png)
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/994e89a2-0686-45fe-a7d7-b12bfc856364" />
 
 ## Review the AI's results
 
@@ -1225,17 +1242,18 @@ Read the response carefully. Look for an endpoint inventory, evidence references
 
 Some parts of the response:
 
-![image](./attachments/img68.png)
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/7813d4f9-7760-42d6-ad7c-194a05f6b708" />
 
-![image](./attachments/img69.png)
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/8e8779df-494a-418e-a242-b0559d8f449d" />
 
-![image](./attachments/img70.png)
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/316399d5-f38a-439d-8265-54ce5d2b8dd9" />
 
-![image](./attachments/img71.png)
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/37e4a248-8c02-43eb-a5b5-5388124cb7ff" />
 
-![image](./attachments/img72.png)
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/4944302e-37bc-447b-a26f-561f6be75ba2" />
 
-![image](./attachments/img73.png)
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/561a5b3b-3928-48c0-b3bf-7f97d3f9c070" />
+
 
 Ask these questions before accepting a finding:
 
