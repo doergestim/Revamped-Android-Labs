@@ -1,6 +1,6 @@
-# Intent Manipulation
+This is a lab from **John Strand's [Fundamentals of Android Application Security Testing Course](https://learning.antisyphontraining.com/courses/fundamentals-of-android-application-security-testing)** 
 
-If your device isn't booted yet, launch it with the following, look at [Lab Setup](/New%20Labs/NewLab_Setup.md/#Launching%the%Device)
+<hr>
 
 ## Launching the Device
 
@@ -28,6 +28,8 @@ Behold! Your very own emulated Virtual Android!
 
 ![](/New%20Labs/attachments/devicewindow.png)
 
+<hr>
+
 ## Setup
 
 ### Prerequisites
@@ -50,6 +52,8 @@ sudo apt install -y default-jre
 ![Update](./images/update.png)
 
 ![Downloading jre](./images/jre.png)
+
+<br>
 
 ### Installing apktool
 
@@ -85,6 +89,8 @@ Now we try to open apktool in CLI (terminal).
 
 This is how you should see it.
 
+<br>
+
 ### Connect ADB to the Android VM
 
 In the same terminal, execute the following commands to connect to the Android VM using **ADB (Android Debug Bridge)**:
@@ -106,6 +112,8 @@ adb root
 > ```bash
 > adb install final.apk
 > ```
+
+<hr>
 
 ## What is an intent?
 
@@ -177,6 +185,8 @@ For our example, we will do this by using our best friend `adb`.
 
 Before moving on, go ahead and press `Q` in the terminal to exit the `less` view.
 
+<hr>
+
 ## Invoking Intents from ADB
 
 By using the adb shell, we can execute a specific activity within the app.
@@ -218,9 +228,3 @@ The second command requires us to know the name of the intent extra. These can b
 At this point, another thing to check is where you can go from here. With this application, pressing the back arrow will result in the application crashing.
 
 However this is not always the case...
-
-***Want to go back?  
-[Previous Lab](https://github.com/doergestim/Revamped-Android-Labs/blob/main/Labs/LAB_06_Root_Detection_Bypass/instructions.md)***
-
-***Looking for a different lab?  
-[Lab Directory](https://github.com/doergestim/Revamped-Android-Labs/blob/main/navigation.md)***
