@@ -400,13 +400,15 @@ cd ~/Android/Sdk/emulator/
 
 The Android VM may take a short while to start. During the startup process, two dialog boxes will appear. Press **OK** on both of them.
 
-![image](./attachments/img02.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/a3d785b6-9705-43c4-b732-1f7a6d40d664" />
 
-![image](./attachments/img03.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/ae80720a-f1d4-45b5-bbd8-6133160fadc8" />
+
 
 After the Android VM launches, you will be able to interact with it through its graphical interface.
 
-![image](./attachments/img04.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/b8f5db8e-e506-40fc-b9b9-9dc6454b1499" />
+
 
 ## Connect ADB to the Android VM
 
@@ -433,7 +435,8 @@ Select the search icon in Ubuntu, type `HTTP Toolkit`, and press `Enter` to laun
 
 ![image](./attachments/img06.png)
 
-![image](./attachments/img07.png)
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/d7c6e0d2-48a8-4450-aec4-6a5784491f7f" />
+
 
 After HTTP Toolkit launches, open the **Intercept** tab and select **Android Device via ADB**. Then select the `Pixel 9` Android device.
 
@@ -443,21 +446,24 @@ After HTTP Toolkit launches, open the **Intercept** tab and select **Android Dev
 
 The next steps take place inside the Android VM. A prompt will appear informing you that HTTP Toolkit wants to set up a VPN connection. Select **OK**.
 
-![image](./attachments/img10.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/15aa88f1-064e-4bcb-b023-3278ebefb516" />
+
 
 When prompted for notification permissions, select **Allow**.
 
-![image](./attachments/img11.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/edbadaf9-9827-47fb-bd98-9dad94e4d07d" />
+
 
 HTTP Toolkit is now connected to the Android VM.
 
-![image](./attachments/img12.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/782e8b3d-ed34-4518-bac4-cb5e34cc3c05" />
 
 Press the **Test interception** button.
 
-![image](./attachments/img13.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/0a6bee8e-3b27-4766-8b76-9fff01aab89d" />
 
-![image](./attachments/img14.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/ab8b20ca-e63b-4ccd-9220-33a85aed65d9" />
+
 
 Then return to HTTP Toolkit and open the **View** tab to inspect the captured traffic.
 
@@ -481,7 +487,8 @@ adb -s 127.0.0.1:5555 install AndroidLab.apk
 
 Go back to the Android VM and ensure that the application has been installed. Search for the APK named **Notes App**.
 
-![image](./attachments/img18.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/09e1087e-5c3a-4268-8f21-55ae6f5802eb" />
+
 
 <hr>
 
@@ -524,7 +531,8 @@ Go to the Android VM and launch the application we installed in the previous ste
 
 You will come across the following window.
 
-![image](./attachments/img23.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/abd2104f-8097-4b0a-bce2-77ac3e92435b" />
+
 
 For the lab, we first need to specify the server URL endpoint. Therefore, in a terminal, find the Ubuntu VM's IP.
 
@@ -542,9 +550,11 @@ In our case our input will be `http://10.10.124.7:8081/api/`.
 >
 > Your IP will be different. Use yours!
 
-![image](./attachments/img25.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/10a23f60-8603-45e4-8290-fb5b742ce243" />
 
-![image](./attachments/img26.png)
+
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/a7903846-8842-4ace-8eff-b8ed6dccd83a" />
+
 
 <hr>
 
@@ -558,17 +568,20 @@ Firstly, we have to create an account. Press the **Create account** button, and 
 - **Email**: `user1@android.labs`
 - **Password**: `12345678` (The password must have a length of at least 8 characters)
 
-![image](./attachments/img27.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/e5c790e4-00f4-44b7-9fcf-077acd1fae73" />
 
-![image](./attachments/img28.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/61a60c54-dd0b-4a3a-abab-bb6840a133ed" />
+
 
 Then login to your account.
 
-![image](./attachments/img29.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/a89d131f-5c1b-4067-b9b3-741b9b3a0f83" />
+
 
 Now we can see our account's dashboard.
 
-![image](./attachments/img30.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/196884b6-dd97-4f90-b8aa-bc2efe427778" />
+
 
 We have four buttons, navigate to all of them (except Logout) in order to create some traffic.
 
@@ -578,7 +591,8 @@ We have four buttons, navigate to all of them (except Logout) in order to create
 
 It will open a new window that displays your account information. From there, you can edit your profile by pressing the **Edit Profile** button and view your account card by pressing the **View my account card** button.
 
-![image](./attachments/img31.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/2ffce749-e1fe-4725-8a3a-4ee7ab1e5a9b" />
+
 
 <br>
 
@@ -586,16 +600,18 @@ It will open a new window that displays your account information. From there, yo
 
 If you want to create a new note or see an existing one, you will use this button. It will open a new window where it will provide you with these functionalities.
 
-![image](./attachments/img32.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/813b534e-e774-466e-9748-f457cb38a19b" />
+
 
 Let's create our first note. Fill in the fields with the following info:
 
 - **Title**: `Note 1`
 - **Note**: `Creating more traffic`
 
-![image](./attachments/img33.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/b6ade46a-bc7d-4e28-828d-38606aa758ba" />
 
-![image](./attachments/img34.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/9288a118-bcb8-4a6a-98b6-109c4dcae5d5" />
+
 
 <br>
 
@@ -603,7 +619,8 @@ Let's create our first note. Fill in the fields with the following info:
 
 This button triggers the API we used before from the terminal to check that the server works.
 
-![image](./attachments/img35.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/229f24dd-f1c7-4c99-872e-13b3cacc4b86" />
+
 
 ---
 
@@ -653,25 +670,30 @@ A **Mass Assignment vulnerability** occurs when a backend accepts and applies ad
 
 Go to the **My Profile** tab in the application.
 
-![image](./attachments/img31.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/b99e9f0c-62cc-48d1-9a02-9bda1d8e22a7" />
+
 
 As we can see, we have an **Edit Profile** button.
 
-![image](./attachments/img42.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/f9083af3-25a8-446f-8f60-2d9a78421253" />
+
 
 Let's update our profile and inspect the request.
 
 In the Edit Profile tab, we can only edit our name, email, and bio.
 
-![image](./attachments/img43.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/344d1123-0a25-4d21-83cc-cb6069236235" />
+
 
 For now, add a bio and save it.
 
-![image](./attachments/img44.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/725b4033-4f41-4955-98f3-32f08263b974" />
+
 
 We can see that the bio has been added to our profile.
 
-![image](./attachments/img45.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/d4e4bc42-8415-40a3-8cec-455ddebb983e" />
+
 
 Open the request at the View tab in HTTP Toolkit.
 
@@ -715,7 +737,7 @@ Now the rule is ready. Save it and ensure it is activated.
 
 Return to the Edit Profile form in the application. This time we won't adjust anything, just submit the form and let's inspect it in the View tab in the HTTP Toolkit.
 
-![image](./attachments/img54.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/aeb2e540-9fb5-463f-bc52-4f6ebe6a7f0d" />
 
 ![image](./attachments/img55.png)
 
@@ -731,7 +753,7 @@ Then add the **role** attribute to the JSON object with the value **admin**. The
 
 Go back to the application and see the role field in your profile. The backend accepted the additional `role` field and changed our role to `admin`. This confirms that the profile endpoint is vulnerable to Mass Assignment, resulting in privilege escalation.
 
-![image](./attachments/img58.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/9ce94ce3-3919-4739-a671-a0d44c6a2bf0" />
 
 <hr>
 
@@ -745,11 +767,13 @@ An **IDOR (Insecure Direct Object Reference)** vulnerability occurs when an appl
 
 Again, in the profile tab in the application, we have another button where we can see our account card.
 
-![image](./attachments/img59.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/a9d2f19e-72d0-4a6a-a4ac-e61d63f9567b" />
+
 
 Press it and see what it returns to us.
 
-![image](./attachments/img60.png)
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/8943d730-2676-4021-b8ce-56b96ca3f556" />
+
 
 As we can see, it doesn't return much information in the UI, only our ID. Let's inspect the request.
 
