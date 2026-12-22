@@ -1,6 +1,4 @@
-# JADX
-
-## In this lab we will
+## Lab Objective:
 
 - Install JADX and download the training app on Ubuntu.
 - Open and decompile an Android app in JADX.
