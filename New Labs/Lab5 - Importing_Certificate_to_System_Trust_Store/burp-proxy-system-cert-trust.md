@@ -1,6 +1,10 @@
-# Import Burp's Certificate to the System Trust Store
+This is a lab from **John Strand's [Fundamentals of Android Application Security Testing Course](https://learning.antisyphontraining.com/courses/fundamentals-of-android-application-security-testing)** 
+
+<hr>
 
 In this lab, you will install Burp Suite, connect an Android emulator to its proxy, and add Burp's certificate to Android's **system trust store**. You will then view decrypted HTTPS traffic from the emulator's browser. All setup is included below; you can begin with a fresh course VM.
+
+<hr>
 
 ## Before You Start
 
@@ -10,6 +14,8 @@ The steps below install Burp and the additional Ubuntu tools used in this lab. R
 
 > [!IMPORTANT]
 > This lab requires **`adb root`**. Use the supplied course emulator; Google Play system images do not allow this root access. Android 15 reads system certificates from `/apex/com.android.conscrypt/cacerts`, so we will create a temporary overlay for that store.
+
+<hr>
 
 ## Step 1: Install and Start Burp Suite
 
@@ -48,6 +54,8 @@ In Burp's startup windows:
 
 **Keep Burp open for the rest of the lab.** The proxy receives traffic only while Burp is running.
 
+<hr>
+
 ## Step 2: Start Android and Connect ADB
 
 Close any running Android emulator. In a **second Ubuntu terminal**, start the supplied Pixel_9:
@@ -80,6 +88,8 @@ adb -s emulator-5554 shell getprop ro.build.version.release
 
 The results should include **`uid=0(root)`**, **`35`**, and **`15`**. If root is refused, stop here: the emulator is not using the required course image.
 
+<hr>
+
 ## Step 3: Configure and Check the Proxy
 
 In Burp, open **Proxy → Proxy settings**. Under **Proxy listeners**, confirm that **`127.0.0.1:8080`** has **Running** checked. If the listener is missing, click **Add**, set **Bind to port** to `8080` and **Bind to address** to **Loopback only**, then click **OK**.
@@ -97,6 +107,8 @@ adb -s emulator-5554 shell settings get global http_proxy
 
 The output should be **`10.0.2.2:8080`**. Inside the Android emulator, `10.0.2.2` reaches the Ubuntu VM's localhost, where Burp is listening.
 
+<hr>
+
 ## Step 4: Check That HTTP Traffic Reaches Burp
 
 Check the connection with a plain HTTP page:
@@ -112,6 +124,8 @@ In Burp, open **Proxy → HTTP history**. Select a request to `neverssl.com` and
 ![HTTP traffic from the emulator appearing in Burp](images/burp_http_history.png)
 
 If no request appears, check the listener's **Running** box, the proxy value above, and that **Intercept is off** before continuing.
+
+<hr>
 
 ## Step 5: Export This Burp Installation's Certificate
 
@@ -142,6 +156,8 @@ openssl x509 -inform DER -in "$HOME/BurpCA.der" -noout -subject -issuer
 
 The certificate details should identify **PortSwigger**. We will install this certificate directly into the system store; installing it into the user store is not a prerequisite.
 
+<hr>
+
 ## Step 6: Prepare the Certificate
 
 Android names each system CA file after a hash of its subject, followed by `.0`. Convert the DER certificate to PEM, calculate that hash, and copy the certificate to Android:
@@ -155,6 +171,8 @@ adb -s emulator-5554 push "$HOME/${HASH}.0" "/data/local/tmp/${HASH}.0"
 ```
 
 **Keep the hash shown in your terminal visible.** It is specific to your certificate, so it may differ from the examples and screenshots.
+
+<hr>
 
 ## Step 7: Overlay the System Trust Store
 
@@ -241,6 +259,8 @@ adb -s emulator-5554 shell 'grep cacerts /proc/$(pidof zygote64)/mountinfo'
 
 The first command should show your file with **`-rw-r--r--`**, owner **`root root`**, and label **`u:object_r:system_security_cacerts_file:s0`**. The second should include a mount at **`/apex/com.android.conscrypt/cacerts`** backed by **`tmpfs`**.
 
+<hr>
+
 ## Step 8: Verify the Certificate in Android Settings
 
 Settings and its certificate service may have started before the overlay. Restart them from the Ubuntu terminal:
@@ -257,6 +277,8 @@ On Android, open **Settings → Security & privacy → More security & privacy �
 ![PortSwigger CA listed in Android's system trust store](images/system_cert.png)
 
 Confirm that the certificate is on the **System** tab before proceeding.
+
+<hr>
 
 ## Step 9: View Decrypted HTTPS Traffic
 
