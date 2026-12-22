@@ -1,3 +1,7 @@
+This is a lab from **John Strand's [Fundamentals of Android Application Security Testing Course](https://learning.antisyphontraining.com/courses/fundamentals-of-android-application-security-testing)** 
+
+<hr>
+
 Many apps refuse to run on a rooted phone or an emulator. They call it a security feature: on a compromised device an attacker can read the app's memory, hook its functions, and dump its secrets, so the app checks for signs of root and exits if it finds any.
 
 As a tester, that check is the first thing standing between you and the app. In this lab you will make an app that quits on our emulator run anyway, by hooking its root check at runtime with **Frida**. Nothing about the app on disk changes; we only change what its code returns while it runs.
